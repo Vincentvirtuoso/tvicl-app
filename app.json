@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "tvicl-mobile-app",
-    "slug": "tvicl-mobile-app",
+    "name": "property_hub-mobile-app",
+    "slug": "property_hub-mobile-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "tviclmobileapp",
+    "scheme": "property",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
